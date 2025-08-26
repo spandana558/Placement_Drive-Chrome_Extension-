@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Placement Drive Calendar Sync",
+  "version": "1.0",
+  "description": "Sync placement drive emails to Google Calendar automatically.",
+  "permissions": [
+    "identity",
+    "storage",
+    "alarms",
+    "https://www.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "657245135878-gfmj9sv3ipuorinvmf7uog03e7hqmf9j.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://www.googleapis.com/auth/calendar.events"
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["https://www.googleapis.com/"]
+}
